@@ -1,0 +1,6 @@
+@GestaoChamados_HostAddress = http://localhost:5236
+
+GET {{GestaoChamados_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,16 @@
+{
+  "sistemaNome": "Sistema de CFTV",
+  "servicoNome": "Manutenção",
+  "fornecedorRazaoSocial": "Fornecedor A1",
+  "descricao": "Chamado teste com 3 itens",
+  "itens": [
+    {
+      "equipamentoNome": "Switch Core - Saguão",
+      "quantidade": 1
+    },
+    {
+      "equipamentoNome": "Switch Acesso 24p - Sala de Atendimento",
+      "quantidade": 2
+    }
+  ]
+}

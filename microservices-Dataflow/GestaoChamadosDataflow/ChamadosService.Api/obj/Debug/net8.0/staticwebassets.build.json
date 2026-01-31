@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "mbdE20ehlzPmTefq1pQHxDn81oFYblWwLzwauWBVMok=",
+  "Source": "ChamadosService.Api",
+  "BasePath": "_content/ChamadosService.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

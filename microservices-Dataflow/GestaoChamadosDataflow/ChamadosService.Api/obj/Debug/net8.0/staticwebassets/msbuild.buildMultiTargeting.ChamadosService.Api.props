@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\ChamadosService.Api.props" />
+</Project>

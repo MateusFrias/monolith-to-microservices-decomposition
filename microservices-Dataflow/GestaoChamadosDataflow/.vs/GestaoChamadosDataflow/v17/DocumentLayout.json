@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\TCC\\GestaoChamadosDataflow\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{528D55B2-DF74-414B-BB1C-283593F25F0D}|ChamadosService.Api\\ChamadosService.Api.csproj|g:\\tcc\\gestaochamadosdataflow\\chamadosservice.api\\controllers\\chamadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{528D55B2-DF74-414B-BB1C-283593F25F0D}|ChamadosService.Api\\ChamadosService.Api.csproj|solutionrelative:chamadosservice.api\\controllers\\chamadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94AD3779-3C7E-4BAB-BA9B-6E2A28F18F63}|FaturamentoService.Api\\FaturamentoService.Api.csproj|g:\\tcc\\gestaochamadosdataflow\\faturamentoservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94AD3779-3C7E-4BAB-BA9B-6E2A28F18F63}|FaturamentoService.Api\\FaturamentoService.Api.csproj|solutionrelative:faturamentoservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94AD3779-3C7E-4BAB-BA9B-6E2A28F18F63}|FaturamentoService.Api\\FaturamentoService.Api.csproj|g:\\tcc\\gestaochamadosdataflow\\faturamentoservice.api\\services\\faturamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94AD3779-3C7E-4BAB-BA9B-6E2A28F18F63}|FaturamentoService.Api\\FaturamentoService.Api.csproj|solutionrelative:faturamentoservice.api\\services\\faturamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94AD3779-3C7E-4BAB-BA9B-6E2A28F18F63}|FaturamentoService.Api\\FaturamentoService.Api.csproj|g:\\tcc\\gestaochamadosdataflow\\faturamentoservice.api\\contracts\\faturamentomessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94AD3779-3C7E-4BAB-BA9B-6E2A28F18F63}|FaturamentoService.Api\\FaturamentoService.Api.csproj|solutionrelative:faturamentoservice.api\\contracts\\faturamentomessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94AD3779-3C7E-4BAB-BA9B-6E2A28F18F63}|FaturamentoService.Api\\FaturamentoService.Api.csproj|g:\\tcc\\gestaochamadosdataflow\\faturamentoservice.api\\data\\faturamentodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94AD3779-3C7E-4BAB-BA9B-6E2A28F18F63}|FaturamentoService.Api\\FaturamentoService.Api.csproj|solutionrelative:faturamentoservice.api\\data\\faturamentodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{528D55B2-DF74-414B-BB1C-283593F25F0D}|ChamadosService.Api\\ChamadosService.Api.csproj|g:\\tcc\\gestaochamadosdataflow\\chamadosservice.api\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{528D55B2-DF74-414B-BB1C-283593F25F0D}|ChamadosService.Api\\ChamadosService.Api.csproj|solutionrelative:chamadosservice.api\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{528D55B2-DF74-414B-BB1C-283593F25F0D}|ChamadosService.Api\\ChamadosService.Api.csproj|g:\\tcc\\gestaochamadosdataflow\\chamadosservice.api\\data\\chamadosdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{528D55B2-DF74-414B-BB1C-283593F25F0D}|ChamadosService.Api\\ChamadosService.Api.csproj|solutionrelative:chamadosservice.api\\data\\chamadosdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{528D55B2-DF74-414B-BB1C-283593F25F0D}|ChamadosService.Api\\ChamadosService.Api.csproj|g:\\tcc\\gestaochamadosdataflow\\chamadosservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{528D55B2-DF74-414B-BB1C-283593F25F0D}|ChamadosService.Api\\ChamadosService.Api.csproj|solutionrelative:chamadosservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{528D55B2-DF74-414B-BB1C-283593F25F0D}|ChamadosService.Api\\ChamadosService.Api.csproj|g:\\tcc\\gestaochamadosdataflow\\chamadosservice.api\\contracts\\itemcontratomessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{528D55B2-DF74-414B-BB1C-283593F25F0D}|ChamadosService.Api\\ChamadosService.Api.csproj|solutionrelative:chamadosservice.api\\contracts\\itemcontratomessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{528D55B2-DF74-414B-BB1C-283593F25F0D}|ChamadosService.Api\\ChamadosService.Api.csproj|g:\\tcc\\gestaochamadosdataflow\\chamadosservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{528D55B2-DF74-414B-BB1C-283593F25F0D}|ChamadosService.Api\\ChamadosService.Api.csproj|solutionrelative:chamadosservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94AD3779-3C7E-4BAB-BA9B-6E2A28F18F63}|FaturamentoService.Api\\FaturamentoService.Api.csproj|g:\\tcc\\gestaochamadosdataflow\\faturamentoservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{94AD3779-3C7E-4BAB-BA9B-6E2A28F18F63}|FaturamentoService.Api\\FaturamentoService.Api.csproj|solutionrelative:faturamentoservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamadosDataflow\\FaturamentoService.Api\\Program.cs",
+              "RelativeDocumentMoniker": "FaturamentoService.Api\\Program.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamadosDataflow\\FaturamentoService.Api\\Program.cs",
+              "RelativeToolTip": "FaturamentoService.Api\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAABYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T05:06:16.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FaturamentoDbContext.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamadosDataflow\\FaturamentoService.Api\\Data\\FaturamentoDbContext.cs",
+              "RelativeDocumentMoniker": "FaturamentoService.Api\\Data\\FaturamentoDbContext.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamadosDataflow\\FaturamentoService.Api\\Data\\FaturamentoDbContext.cs",
+              "RelativeToolTip": "FaturamentoService.Api\\Data\\FaturamentoDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:41:32.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamadosDataflow\\ChamadosService.Api\\docker-compose.yml",
+              "RelativeDocumentMoniker": "ChamadosService.Api\\docker-compose.yml",
+              "ToolTip": "G:\\TCC\\GestaoChamadosDataflow\\ChamadosService.Api\\docker-compose.yml",
+              "RelativeToolTip": "ChamadosService.Api\\docker-compose.yml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-09-22T04:06:30.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamadosDataflow\\ChamadosService.Api\\Program.cs",
+              "RelativeDocumentMoniker": "ChamadosService.Api\\Program.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamadosDataflow\\ChamadosService.Api\\Program.cs",
+              "RelativeToolTip": "ChamadosService.Api\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T03:57:39.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ItemContratoMessage.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamadosDataflow\\ChamadosService.Api\\Contracts\\ItemContratoMessage.cs",
+              "RelativeDocumentMoniker": "ChamadosService.Api\\Contracts\\ItemContratoMessage.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamadosDataflow\\ChamadosService.Api\\Contracts\\ItemContratoMessage.cs",
+              "RelativeToolTip": "ChamadosService.Api\\Contracts\\ItemContratoMessage.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T03:44:38.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamadosDataflow\\ChamadosService.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "ChamadosService.Api\\appsettings.json",
+              "ToolTip": "G:\\TCC\\GestaoChamadosDataflow\\ChamadosService.Api\\appsettings.json",
+              "RelativeToolTip": "ChamadosService.Api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-22T03:41:19.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChamadosDbContext.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamadosDataflow\\ChamadosService.Api\\Data\\ChamadosDbContext.cs",
+              "RelativeDocumentMoniker": "ChamadosService.Api\\Data\\ChamadosDbContext.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamadosDataflow\\ChamadosService.Api\\Data\\ChamadosDbContext.cs",
+              "RelativeToolTip": "ChamadosService.Api\\Data\\ChamadosDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T03:31:10.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamadosDataflow\\FaturamentoService.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "FaturamentoService.Api\\appsettings.json",
+              "ToolTip": "G:\\TCC\\GestaoChamadosDataflow\\FaturamentoService.Api\\appsettings.json",
+              "RelativeToolTip": "FaturamentoService.Api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-22T00:49:41.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChamadosController.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamadosDataflow\\ChamadosService.Api\\Controllers\\ChamadosController.cs",
+              "RelativeDocumentMoniker": "ChamadosService.Api\\Controllers\\ChamadosController.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamadosDataflow\\ChamadosService.Api\\Controllers\\ChamadosController.cs",
+              "RelativeToolTip": "ChamadosService.Api\\Controllers\\ChamadosController.cs",
+              "ViewState": "AQIAAD8AAAAAAAAAAAAowE8AAABLAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T00:23:59.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FaturamentoMessage.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamadosDataflow\\FaturamentoService.Api\\Contracts\\FaturamentoMessage.cs",
+              "RelativeDocumentMoniker": "FaturamentoService.Api\\Contracts\\FaturamentoMessage.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamadosDataflow\\FaturamentoService.Api\\Contracts\\FaturamentoMessage.cs",
+              "RelativeToolTip": "FaturamentoService.Api\\Contracts\\FaturamentoMessage.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T05:05:47.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FaturamentoService.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamadosDataflow\\FaturamentoService.Api\\Services\\FaturamentoService.cs",
+              "RelativeDocumentMoniker": "FaturamentoService.Api\\Services\\FaturamentoService.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamadosDataflow\\FaturamentoService.Api\\Services\\FaturamentoService.cs",
+              "RelativeToolTip": "FaturamentoService.Api\\Services\\FaturamentoService.cs",
+              "ViewState": "AQIAAEwAAAAAAAAAAAAmwGQAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T00:26:36.787Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

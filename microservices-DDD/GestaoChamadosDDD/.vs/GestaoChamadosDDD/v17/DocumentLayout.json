@@ -1,0 +1,373 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C2FB30-23B2-4528-99AA-B5929C50973F}|ChamadosService.Api\\ChamadosService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\chamadosservice.api\\data\\chamadosdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5C2FB30-23B2-4528-99AA-B5929C50973F}|ChamadosService.Api\\ChamadosService.Api.csproj|solutionrelative:chamadosservice.api\\data\\chamadosdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E2E8A9-8A0A-4474-8AEE-939FA0512DBC}|FaturamentoService.Api\\FaturamentoService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\faturamentoservice.api\\services\\faturamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E2E8A9-8A0A-4474-8AEE-939FA0512DBC}|FaturamentoService.Api\\FaturamentoService.Api.csproj|solutionrelative:faturamentoservice.api\\services\\faturamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C2FB30-23B2-4528-99AA-B5929C50973F}|ChamadosService.Api\\ChamadosService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\chamadosservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F5C2FB30-23B2-4528-99AA-B5929C50973F}|ChamadosService.Api\\ChamadosService.Api.csproj|solutionrelative:chamadosservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E2E8A9-8A0A-4474-8AEE-939FA0512DBC}|FaturamentoService.Api\\FaturamentoService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\faturamentoservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{45E2E8A9-8A0A-4474-8AEE-939FA0512DBC}|FaturamentoService.Api\\FaturamentoService.Api.csproj|solutionrelative:faturamentoservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A775B1D-8279-4050-8F99-5ACE93751808}|FornecedorService.Api\\FornecedorService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\fornecedorservice.api\\controllers\\fornecedorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A775B1D-8279-4050-8F99-5ACE93751808}|FornecedorService.Api\\FornecedorService.Api.csproj|solutionrelative:fornecedorservice.api\\controllers\\fornecedorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C2FB30-23B2-4528-99AA-B5929C50973F}|ChamadosService.Api\\ChamadosService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\chamadosservice.api\\controllers\\chamadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5C2FB30-23B2-4528-99AA-B5929C50973F}|ChamadosService.Api\\ChamadosService.Api.csproj|solutionrelative:chamadosservice.api\\controllers\\chamadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E2E8A9-8A0A-4474-8AEE-939FA0512DBC}|FaturamentoService.Api\\FaturamentoService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\faturamentoservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E2E8A9-8A0A-4474-8AEE-939FA0512DBC}|FaturamentoService.Api\\FaturamentoService.Api.csproj|solutionrelative:faturamentoservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E2E8A9-8A0A-4474-8AEE-939FA0512DBC}|FaturamentoService.Api\\FaturamentoService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\faturamentoservice.api\\contracts\\faturamentomessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E2E8A9-8A0A-4474-8AEE-939FA0512DBC}|FaturamentoService.Api\\FaturamentoService.Api.csproj|solutionrelative:faturamentoservice.api\\contracts\\faturamentomessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{577BC79B-F20C-46FF-84E1-F61699B8FC79}|ContratoService.Api\\ContratoService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\contratoservice.api\\controllers\\contratocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{577BC79B-F20C-46FF-84E1-F61699B8FC79}|ContratoService.Api\\ContratoService.Api.csproj|solutionrelative:contratoservice.api\\controllers\\contratocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E2E8A9-8A0A-4474-8AEE-939FA0512DBC}|FaturamentoService.Api\\FaturamentoService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\faturamentoservice.api\\faturamentoservice.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{45E2E8A9-8A0A-4474-8AEE-939FA0512DBC}|FaturamentoService.Api\\FaturamentoService.Api.csproj|solutionrelative:faturamentoservice.api\\faturamentoservice.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E2E8A9-8A0A-4474-8AEE-939FA0512DBC}|FaturamentoService.Api\\FaturamentoService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\faturamentoservice.api\\domain\\faturamentoitemchamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E2E8A9-8A0A-4474-8AEE-939FA0512DBC}|FaturamentoService.Api\\FaturamentoService.Api.csproj|solutionrelative:faturamentoservice.api\\domain\\faturamentoitemchamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E2E8A9-8A0A-4474-8AEE-939FA0512DBC}|FaturamentoService.Api\\FaturamentoService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\faturamentoservice.api\\data\\faturamentodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E2E8A9-8A0A-4474-8AEE-939FA0512DBC}|FaturamentoService.Api\\FaturamentoService.Api.csproj|solutionrelative:faturamentoservice.api\\data\\faturamentodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{577BC79B-F20C-46FF-84E1-F61699B8FC79}|ContratoService.Api\\ContratoService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\contratoservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{577BC79B-F20C-46FF-84E1-F61699B8FC79}|ContratoService.Api\\ContratoService.Api.csproj|solutionrelative:contratoservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A775B1D-8279-4050-8F99-5ACE93751808}|FornecedorService.Api\\FornecedorService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\fornecedorservice.api\\migrations\\fornecedordbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A775B1D-8279-4050-8F99-5ACE93751808}|FornecedorService.Api\\FornecedorService.Api.csproj|solutionrelative:fornecedorservice.api\\migrations\\fornecedordbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{577BC79B-F20C-46FF-84E1-F61699B8FC79}|ContratoService.Api\\ContratoService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\contratoservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{577BC79B-F20C-46FF-84E1-F61699B8FC79}|ContratoService.Api\\ContratoService.Api.csproj|solutionrelative:contratoservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A775B1D-8279-4050-8F99-5ACE93751808}|FornecedorService.Api\\FornecedorService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\fornecedorservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A775B1D-8279-4050-8F99-5ACE93751808}|FornecedorService.Api\\FornecedorService.Api.csproj|solutionrelative:fornecedorservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A775B1D-8279-4050-8F99-5ACE93751808}|FornecedorService.Api\\FornecedorService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\fornecedorservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9A775B1D-8279-4050-8F99-5ACE93751808}|FornecedorService.Api\\FornecedorService.Api.csproj|solutionrelative:fornecedorservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{577BC79B-F20C-46FF-84E1-F61699B8FC79}|ContratoService.Api\\ContratoService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\contratoservice.api\\data\\contratodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{577BC79B-F20C-46FF-84E1-F61699B8FC79}|ContratoService.Api\\ContratoService.Api.csproj|solutionrelative:contratoservice.api\\data\\contratodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{577BC79B-F20C-46FF-84E1-F61699B8FC79}|ContratoService.Api\\ContratoService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\contratoservice.api\\domain\\precoequipamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{577BC79B-F20C-46FF-84E1-F61699B8FC79}|ContratoService.Api\\ContratoService.Api.csproj|solutionrelative:contratoservice.api\\domain\\precoequipamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{577BC79B-F20C-46FF-84E1-F61699B8FC79}|ContratoService.Api\\ContratoService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\contratoservice.api\\domain\\coberturacontrato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{577BC79B-F20C-46FF-84E1-F61699B8FC79}|ContratoService.Api\\ContratoService.Api.csproj|solutionrelative:contratoservice.api\\domain\\coberturacontrato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{577BC79B-F20C-46FF-84E1-F61699B8FC79}|ContratoService.Api\\ContratoService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\contratoservice.api\\domain\\bonusmulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{577BC79B-F20C-46FF-84E1-F61699B8FC79}|ContratoService.Api\\ContratoService.Api.csproj|solutionrelative:contratoservice.api\\domain\\bonusmulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A775B1D-8279-4050-8F99-5ACE93751808}|FornecedorService.Api\\FornecedorService.Api.csproj|g:\\tcc\\monolith-to-microservices-decomposition\\microservices-ddd\\gestaochamadosddd\\fornecedorservice.api\\data\\fornecedordbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A775B1D-8279-4050-8F99-5ACE93751808}|FornecedorService.Api\\FornecedorService.Api.csproj|solutionrelative:fornecedorservice.api\\data\\fornecedordbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChamadosDbContext.cs",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ChamadosService.Api\\Data\\ChamadosDbContext.cs",
+              "RelativeDocumentMoniker": "ChamadosService.Api\\Data\\ChamadosDbContext.cs",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ChamadosService.Api\\Data\\ChamadosDbContext.cs",
+              "RelativeToolTip": "ChamadosService.Api\\Data\\ChamadosDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T17:50:11.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ChamadosService.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "ChamadosService.Api\\appsettings.json",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ChamadosService.Api\\appsettings.json",
+              "RelativeToolTip": "ChamadosService.Api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-22T05:26:31.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FaturamentoService.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "FaturamentoService.Api\\appsettings.json",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FaturamentoService.Api\\appsettings.json",
+              "RelativeToolTip": "FaturamentoService.Api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-22T05:26:19.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FaturamentoService.cs",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FaturamentoService.Api\\Services\\FaturamentoService.cs",
+              "RelativeDocumentMoniker": "FaturamentoService.Api\\Services\\FaturamentoService.cs",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FaturamentoService.Api\\Services\\FaturamentoService.cs",
+              "RelativeToolTip": "FaturamentoService.Api\\Services\\FaturamentoService.cs",
+              "ViewState": "AQIAAEYAAAAAAAAAAAASwGUAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T05:06:06.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FaturamentoMessage.cs",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FaturamentoService.Api\\Contracts\\FaturamentoMessage.cs",
+              "RelativeDocumentMoniker": "FaturamentoService.Api\\Contracts\\FaturamentoMessage.cs",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FaturamentoService.Api\\Contracts\\FaturamentoMessage.cs",
+              "RelativeToolTip": "FaturamentoService.Api\\Contracts\\FaturamentoMessage.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T05:05:55.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FaturamentoService.Api.csproj",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FaturamentoService.Api\\FaturamentoService.Api.csproj",
+              "RelativeDocumentMoniker": "FaturamentoService.Api\\FaturamentoService.Api.csproj",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FaturamentoService.Api\\FaturamentoService.Api.csproj",
+              "RelativeToolTip": "FaturamentoService.Api\\FaturamentoService.Api.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-22T05:04:34.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChamadosController.cs",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ChamadosService.Api\\Controllers\\ChamadosController.cs",
+              "RelativeDocumentMoniker": "ChamadosService.Api\\Controllers\\ChamadosController.cs",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ChamadosService.Api\\Controllers\\ChamadosController.cs",
+              "RelativeToolTip": "ChamadosService.Api\\Controllers\\ChamadosController.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAhwBoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:58:21.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FaturamentoDbContext.cs",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FaturamentoService.Api\\Data\\FaturamentoDbContext.cs",
+              "RelativeDocumentMoniker": "FaturamentoService.Api\\Data\\FaturamentoDbContext.cs",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FaturamentoService.Api\\Data\\FaturamentoDbContext.cs",
+              "RelativeToolTip": "FaturamentoService.Api\\Data\\FaturamentoDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACoAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T05:04:36.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FaturamentoItemChamado.cs",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FaturamentoService.Api\\Domain\\FaturamentoItemChamado.cs",
+              "RelativeDocumentMoniker": "FaturamentoService.Api\\Domain\\FaturamentoItemChamado.cs",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FaturamentoService.Api\\Domain\\FaturamentoItemChamado.cs",
+              "RelativeToolTip": "FaturamentoService.Api\\Domain\\FaturamentoItemChamado.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T05:04:27.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FornecedorService.Api\\Program.cs",
+              "RelativeDocumentMoniker": "FornecedorService.Api\\Program.cs",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FornecedorService.Api\\Program.cs",
+              "RelativeToolTip": "FornecedorService.Api\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:49:34.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ContratoService.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "ContratoService.Api\\appsettings.json",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ContratoService.Api\\appsettings.json",
+              "RelativeToolTip": "ContratoService.Api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-22T04:49:13.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FornecedorController.cs",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FornecedorService.Api\\Controllers\\FornecedorController.cs",
+              "RelativeDocumentMoniker": "FornecedorService.Api\\Controllers\\FornecedorController.cs",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FornecedorService.Api\\Controllers\\FornecedorController.cs",
+              "RelativeToolTip": "FornecedorService.Api\\Controllers\\FornecedorController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAABJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:39:01.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FaturamentoService.Api\\Program.cs",
+              "RelativeDocumentMoniker": "FaturamentoService.Api\\Program.cs",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FaturamentoService.Api\\Program.cs",
+              "RelativeToolTip": "FaturamentoService.Api\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T05:17:10.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ContratoController.cs",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ContratoService.Api\\Controllers\\ContratoController.cs",
+              "RelativeDocumentMoniker": "ContratoService.Api\\Controllers\\ContratoController.cs",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ContratoService.Api\\Controllers\\ContratoController.cs",
+              "RelativeToolTip": "ContratoService.Api\\Controllers\\ContratoController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:41:00.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FornecedorService.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "FornecedorService.Api\\appsettings.json",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FornecedorService.Api\\appsettings.json",
+              "RelativeToolTip": "FornecedorService.Api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-22T04:49:16.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ContratoService.Api\\Program.cs",
+              "RelativeDocumentMoniker": "ContratoService.Api\\Program.cs",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ContratoService.Api\\Program.cs",
+              "RelativeToolTip": "ContratoService.Api\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:49:32.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PrecoEquipamento.cs",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ContratoService.Api\\Domain\\PrecoEquipamento.cs",
+              "RelativeDocumentMoniker": "ContratoService.Api\\Domain\\PrecoEquipamento.cs",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ContratoService.Api\\Domain\\PrecoEquipamento.cs",
+              "RelativeToolTip": "ContratoService.Api\\Domain\\PrecoEquipamento.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:44:12.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CoberturaContrato.cs",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ContratoService.Api\\Domain\\CoberturaContrato.cs",
+              "RelativeDocumentMoniker": "ContratoService.Api\\Domain\\CoberturaContrato.cs",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ContratoService.Api\\Domain\\CoberturaContrato.cs",
+              "RelativeToolTip": "ContratoService.Api\\Domain\\CoberturaContrato.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:44:09.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BonusMulta.cs",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ContratoService.Api\\Domain\\BonusMulta.cs",
+              "RelativeDocumentMoniker": "ContratoService.Api\\Domain\\BonusMulta.cs",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ContratoService.Api\\Domain\\BonusMulta.cs",
+              "RelativeToolTip": "ContratoService.Api\\Domain\\BonusMulta.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:43:54.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ContratoDbContext.cs",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ContratoService.Api\\Data\\ContratoDbContext.cs",
+              "RelativeDocumentMoniker": "ContratoService.Api\\Data\\ContratoDbContext.cs",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\ContratoService.Api\\Data\\ContratoDbContext.cs",
+              "RelativeToolTip": "ContratoService.Api\\Data\\ContratoDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:41:38.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FornecedorDbContextModelSnapshot.cs",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FornecedorService.Api\\Migrations\\FornecedorDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "FornecedorService.Api\\Migrations\\FornecedorDbContextModelSnapshot.cs",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FornecedorService.Api\\Migrations\\FornecedorDbContextModelSnapshot.cs",
+              "RelativeToolTip": "FornecedorService.Api\\Migrations\\FornecedorDbContextModelSnapshot.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:58:10.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FornecedorDbContext.cs",
+              "DocumentMoniker": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FornecedorService.Api\\Data\\FornecedorDbContext.cs",
+              "RelativeDocumentMoniker": "FornecedorService.Api\\Data\\FornecedorDbContext.cs",
+              "ToolTip": "G:\\TCC\\monolith-to-microservices-decomposition\\microservices-DDD\\GestaoChamadosDDD\\FornecedorService.Api\\Data\\FornecedorDbContext.cs",
+              "RelativeToolTip": "FornecedorService.Api\\Data\\FornecedorDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAABPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T04:39:25.729Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

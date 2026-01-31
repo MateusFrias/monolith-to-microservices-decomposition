@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "WtMT9WbEj4HNPxXmCVyHv9oSz8g8OkkGI24RrPtFQ5c=",
+  "Source": "ContratoService.Api",
+  "BasePath": "_content/ContratoService.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

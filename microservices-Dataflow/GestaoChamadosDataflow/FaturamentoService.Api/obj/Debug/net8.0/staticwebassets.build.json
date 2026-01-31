@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "Dnzl+RMomFGeVnwTsAcXcc+m/4KeNUn43KUP/gCG5gc=",
+  "Source": "FaturamentoService.Api",
+  "BasePath": "_content/FaturamentoService.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "FqIX3yQjGmI7KLiQzVHV/8dSVGqFno0on0oIZfHBtbg=",
+  "Source": "FornecedorService.Api",
+  "BasePath": "_content/FornecedorService.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

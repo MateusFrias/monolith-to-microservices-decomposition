@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\TCC\\GestaoChamados\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\controllers\\chamadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\controllers\\chamadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\contracts\\chamadoscontracts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\contracts\\chamadoscontracts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\domain\\bonusmulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\domain\\bonusmulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\domain\\ref\\equipamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\domain\\ref\\equipamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\data\\migrations\\20250911025400_addcatalogospoliticas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\data\\migrations\\20250911025400_addcatalogospoliticas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\domain\\ref\\fornecedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\domain\\ref\\fornecedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\domain\\ref\\servico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\domain\\ref\\servico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\domain\\ref\\sistema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\domain\\ref\\sistema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\domain\\precoequipamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\domain\\precoequipamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\domain\\chamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\domain\\chamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\domain\\coberturacontrato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\domain\\coberturacontrato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\domain\\faturamentoitemchamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\domain\\faturamentoitemchamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\domain\\itemchamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\domain\\itemchamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\infra\\requesttimingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\infra\\requesttimingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|g:\\tcc\\gestaochamados\\gestaochamados\\data\\migrations\\20250911024400_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{869549AF-5B00-4E16-A6EB-BEBF777E641A}|GestaoChamados\\GestaoChamados.csproj|solutionrelative:gestaochamados\\data\\migrations\\20250911024400_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PrecoEquipamento.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\PrecoEquipamento.cs",
+              "RelativeDocumentMoniker": "GestaoChamados\\Domain\\PrecoEquipamento.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\PrecoEquipamento.cs",
+              "RelativeToolTip": "GestaoChamados\\Domain\\PrecoEquipamento.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:51:21.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BonusMulta.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\BonusMulta.cs",
+              "RelativeDocumentMoniker": "GestaoChamados\\Domain\\BonusMulta.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\BonusMulta.cs",
+              "RelativeToolTip": "GestaoChamados\\Domain\\BonusMulta.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:51:50.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Sistema.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\Ref\\Sistema.cs",
+              "RelativeDocumentMoniker": "GestaoChamados\\Domain\\Ref\\Sistema.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\Ref\\Sistema.cs",
+              "RelativeToolTip": "GestaoChamados\\Domain\\Ref\\Sistema.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:49:27.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Servico.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\Ref\\Servico.cs",
+              "RelativeDocumentMoniker": "GestaoChamados\\Domain\\Ref\\Servico.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\Ref\\Servico.cs",
+              "RelativeToolTip": "GestaoChamados\\Domain\\Ref\\Servico.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:49:38.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Fornecedor.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\Ref\\Fornecedor.cs",
+              "RelativeDocumentMoniker": "GestaoChamados\\Domain\\Ref\\Fornecedor.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\Ref\\Fornecedor.cs",
+              "RelativeToolTip": "GestaoChamados\\Domain\\Ref\\Fornecedor.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:49:13.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20250911025400_AddCatalogosPoliticas.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Data\\Migrations\\20250911025400_AddCatalogosPoliticas.cs",
+              "RelativeDocumentMoniker": "GestaoChamados\\Data\\Migrations\\20250911025400_AddCatalogosPoliticas.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Data\\Migrations\\20250911025400_AddCatalogosPoliticas.cs",
+              "RelativeToolTip": "GestaoChamados\\Data\\Migrations\\20250911025400_AddCatalogosPoliticas.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:54:00.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Equipamento.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\Ref\\Equipamento.cs",
+              "RelativeDocumentMoniker": "GestaoChamados\\Domain\\Ref\\Equipamento.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\Ref\\Equipamento.cs",
+              "RelativeToolTip": "GestaoChamados\\Domain\\Ref\\Equipamento.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:49:00.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChamadosController.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Controllers\\ChamadosController.cs",
+              "RelativeDocumentMoniker": "GestaoChamados\\Controllers\\ChamadosController.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Controllers\\ChamadosController.cs",
+              "RelativeToolTip": "GestaoChamados\\Controllers\\ChamadosController.cs",
+              "ViewState": "AQIAAEYAAAAAAAAAAAAmwF4AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:57:48.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "GestaoChamados\\Data\\AppDbContext.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "GestaoChamados\\Data\\AppDbContext.cs",
+              "ViewState": "AQIAAJ4AAAAAAAAAAADwv7IAAAB3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:30:27.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChamadosContracts.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Contracts\\ChamadosContracts.cs",
+              "RelativeDocumentMoniker": "GestaoChamados\\Contracts\\ChamadosContracts.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Contracts\\ChamadosContracts.cs",
+              "RelativeToolTip": "GestaoChamados\\Contracts\\ChamadosContracts.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:56:43.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Chamado.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\Chamado.cs",
+              "RelativeDocumentMoniker": "GestaoChamados\\Domain\\Chamado.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\Chamado.cs",
+              "RelativeToolTip": "GestaoChamados\\Domain\\Chamado.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:17:57.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FaturamentoItemChamado.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\FaturamentoItemChamado.cs",
+              "RelativeDocumentMoniker": "GestaoChamados\\Domain\\FaturamentoItemChamado.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\FaturamentoItemChamado.cs",
+              "RelativeToolTip": "GestaoChamados\\Domain\\FaturamentoItemChamado.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:37:29.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CoberturaContrato.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\CoberturaContrato.cs",
+              "RelativeDocumentMoniker": "GestaoChamados\\Domain\\CoberturaContrato.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\CoberturaContrato.cs",
+              "RelativeToolTip": "GestaoChamados\\Domain\\CoberturaContrato.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:51:40.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ItemChamado.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\ItemChamado.cs",
+              "RelativeDocumentMoniker": "GestaoChamados\\Domain\\ItemChamado.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Domain\\ItemChamado.cs",
+              "RelativeToolTip": "GestaoChamados\\Domain\\ItemChamado.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T05:02:01.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "GestaoChamados\\Properties\\launchSettings.json",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Properties\\launchSettings.json",
+              "RelativeToolTip": "GestaoChamados\\Properties\\launchSettings.json",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAACoAAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-17T02:23:43.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Program.cs",
+              "RelativeDocumentMoniker": "GestaoChamados\\Program.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Program.cs",
+              "RelativeToolTip": "GestaoChamados\\Program.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAuwBwAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:16:15.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RequestTimingMiddleware.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Infra\\RequestTimingMiddleware.cs",
+              "RelativeDocumentMoniker": "GestaoChamados\\Infra\\RequestTimingMiddleware.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Infra\\RequestTimingMiddleware.cs",
+              "RelativeToolTip": "GestaoChamados\\Infra\\RequestTimingMiddleware.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAABhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T02:42:38.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20250911024400_InitialCreate.cs",
+              "DocumentMoniker": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Data\\Migrations\\20250911024400_InitialCreate.cs",
+              "RelativeDocumentMoniker": "GestaoChamados\\Data\\Migrations\\20250911024400_InitialCreate.cs",
+              "ToolTip": "G:\\TCC\\GestaoChamados\\GestaoChamados\\Data\\Migrations\\20250911024400_InitialCreate.cs",
+              "RelativeToolTip": "GestaoChamados\\Data\\Migrations\\20250911024400_InitialCreate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAABPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T02:44:00.333Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "sistemaId": 5,
+  "servicoId": 5,
+  "fornecedorId": 150,
+  "descricao": "Abertura unitária de chamado de compra de equipamento",
+  "itens": [
+    {
+      "equipamentoId": 3500,
+      "quantidade": 1
+    },
+    {
+      "equipamentoId": 3501,
+      "quantidade": 2
+    },
+    {
+      "equipamentoId": 3502,
+      "quantidade": 3
+    },
+    {
+      "equipamentoId": 3503,
+      "quantidade": 4
+    },
+    {
+      "equipamentoId": 3504,
+      "quantidade": 5
+    },
+    {
+      "equipamentoId": 3505,
+      "quantidade": 6
+    },
+    {
+      "equipamentoId": 3506,
+      "quantidade": 7
+    },
+    {
+      "equipamentoId": 3507,
+      "quantidade": 8
+    },
+    {
+      "equipamentoId": 3508,
+      "quantidade": 9
+    },
+    {
+      "equipamentoId": 3509,
+      "quantidade": 10
+    }
+
+  ]
+}
