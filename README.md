@@ -1,7 +1,7 @@
 # Monolith to Microservices Decomposition
 
 This repository contains the practical project developed for my **Final Thesis (TCC)** in the  
-**MBA in Software Engineering – University of São Paulo (USP/Esalq)**.
+**MBA in Software Engineering – University of São Paulo (USP/Esalq)**, which was approved with a score of 9.2/10.
 
 The goal of this work is to **compare different strategies for decomposing a monolithic system into microservices**, analyzing architectural trade-offs, coupling, and performance characteristics.
 
